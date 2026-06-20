@@ -6,7 +6,7 @@
 
 ## Overview
 
-This project presents the design, implementation, and verification of a **64-bit RISC-V processor in Verilog**, progressing from a **single-cycle (sequential) datapath** to a **fully pipelined 5-stage architecture**.
+This project presents the design, implementation, and verification of a **32-bit RISC-V processor in Verilog**, progressing from a **single-cycle (sequential) datapath** to a **fully pipelined 5-stage architecture**.
 
 The final design incorporates:
 
